@@ -1,0 +1,38 @@
+// theme.ts
+import { createSystem, defaultConfig } from "@chakra-ui/react";
+
+export const system = createSystem(defaultConfig, {
+  theme: {
+    tokens: {
+      fonts: {},
+      colors: {
+        gray: {
+          DEFAULT: { value: "#eee" }, // 文字やボーダー用のグレー
+          50: { value: "#f7fafc" },
+          100: { value: "#edf2f7" },
+          200: { value: "#e2e8f0" },
+          300: { value: "#cbd5e0" },
+          400: { value: "#a0aec0" },
+          500: { value: "#718096" },
+          600: { value: "#4a5568" },
+          700: { value: "#2d3748" },
+          800: { value: "#1a202c" },
+          900: { value: "#171923" },
+        },
+        teal: {
+          DEFAULT: { value: "#319795" },
+          50: { value: "#E6FFFA" },
+          100: { value: "#B2F5EA" },
+          200: { value: "#81E6D9" },
+          300: { value: "#4FD1C5" },
+          400: { value: "#38B2AC" },
+          500: { value: "#319795" },
+          600: { value: "#2C7A7B" },
+          700: { value: "#285E61" },
+          800: { value: "#234E52" },
+          900: { value: "#1D4044" },
+        },
+      },
+    },
+  },
+});
